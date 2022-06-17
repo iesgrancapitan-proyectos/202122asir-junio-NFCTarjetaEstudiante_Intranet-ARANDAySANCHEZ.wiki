@@ -5,7 +5,7 @@ Desde aquí podrás accedes a cualquier sección de la wiki:
 3. [Estudio Previo](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/3.-Estudio-Previo)
    - 3.1 [Estado Actual](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/3.1-Estado-Actual) 
    - 3.2 [Estudio Soluciones Existentes](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/3.2-Estudio-Soluciones-Existentes)
-4. Plan de trabajo
+4. [Plan de trabajo](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/4.-Plan-de-trabajo)
 5. [Diseño](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/5.-Dise%C3%B1o)
 6. Implementación
    - 6.1 Creación de instancia AWS
