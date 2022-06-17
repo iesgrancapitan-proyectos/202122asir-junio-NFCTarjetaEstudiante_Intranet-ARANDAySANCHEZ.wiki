@@ -18,6 +18,6 @@ Desde aquí podrás accedes a cualquier sección de la wiki:
 8. [Conclusiones](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/8.-Conclusiones)
 9. [Webgrafía](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/9.-Webgrafia)
 10. [Manuales](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/10.-Manuales)
-    - 10.1 Manual Administrador
+    - 10.1 [Manual Administrador](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/10.1-Manual-de-Administraci%C3%B3n)
     - 10.2 [Manual Usuario](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/10.2-Manual-Usuario)
 
