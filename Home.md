@@ -15,14 +15,7 @@ Desde aquí podrás accedes a cualquier sección de la wiki:
         - 6.2.3 Instalación de MySQL Server
    - 6.3 Instalación de phpMyAdmin
 7. Recursos
-   - 7.1 Recursos Hardware
-   - 7.2 Recursos software
-   - 7.3 Personal
-   - 7.4 Presupuesto Personal y Software
 8. Conclusiones
-   - 8.1 Grado de Consecución de objetivos
-   - 8.2 Problemas Encontrados
-   - 8.3 Futuras Mejoras
 9. Webgrafía
 10. Manuales
     - 10.1 Manual Administrador
