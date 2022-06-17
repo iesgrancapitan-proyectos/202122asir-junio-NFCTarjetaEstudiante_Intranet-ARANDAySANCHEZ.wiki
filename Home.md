@@ -16,7 +16,7 @@ Desde aquí podrás accedes a cualquier sección de la wiki:
    - 6.3 Instalación de phpMyAdmin
 7. [Recursos](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/7.-Recursos)
 8. [Conclusiones](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/8.-Conclusiones)
-9. Webgrafía
+9. [Webgrafía](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/9.-Webgrafia)
 10. Manuales
     - 10.1 Manual Administrador
     - 10.2 Manual Usuario
