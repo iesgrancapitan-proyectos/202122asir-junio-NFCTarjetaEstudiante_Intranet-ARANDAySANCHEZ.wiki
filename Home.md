@@ -19,5 +19,5 @@ Desde aquí podrás accedes a cualquier sección de la wiki:
 9. [Webgrafía](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/9.-Webgrafia)
 10. Manuales
     - 10.1 Manual Administrador
-    - 10.2 Manual Usuario
+    - 10.2 [Manual Usuario](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/10.2-Manual-Usuario)
 
