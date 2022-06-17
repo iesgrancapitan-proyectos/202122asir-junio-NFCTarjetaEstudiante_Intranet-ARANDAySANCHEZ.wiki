@@ -2,7 +2,7 @@ En esta wiki podrás encontrar toda la información sobre el proyecto integrado 
 Desde aquí podrás accedes a cualquier sección de la wiki:
 1. Introducción
 2. Objetivos
-3. Estudio Previo
+3. Estudio Previo> 
  3.1 Estado Actual 
  3.2 Estudio Soluciones Existentes
 4. Plan de trabajo
