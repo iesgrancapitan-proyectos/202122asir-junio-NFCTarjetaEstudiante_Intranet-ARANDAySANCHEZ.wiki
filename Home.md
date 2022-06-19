@@ -8,7 +8,7 @@ Desde aquí podrás accedes a cualquier sección de la wiki:
 4. [Plan de trabajo](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/4.-Plan-de-trabajo)
 5. [Diseño](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/5.-Dise%C3%B1o)
 6. [Implementación](https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/6.-Implementaci%C3%B3n)
-   - 6.1 Creación de instancia AWS (https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/6.-Implementaci%C3%B3n#61-creaci%C3%B3n-de-instancia-aws)
+   - 6.1 [Creación de instancia AWS] (https://github.com/iesgrancapitan-proyectos/202122asir-junio-NFCTarjetaEstudiante_Intranet-ARANDAySANCHEZ/wiki/6.-Implementaci%C3%B3n#61-creaci%C3%B3n-de-instancia-aws)
    - 6.2 Instalación de pila LAMP
         - 6.2.1 Instalación de Apache
         - 6.2.2 Instalación de PHP
